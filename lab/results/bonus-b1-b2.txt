@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- D:\Project\VinAI20K\Lab\K5-L3B-Track3-Day18-NguyenAnhQuan-2A202603950-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Project\VinAI20K\Lab\K5-L3B-Track3-Day18-NguyenAnhQuan-2A202603950-MemorySystems4Agent
+configfile: lab\config\pytest.ini
+collecting ... collected 4 items
+
+lab/tests/student/test_bonus_memory.py::test_bonus_b1_confidence_scoring_separates_certain_and_hedged PASSED [ 25%]
+lab/tests/student/test_bonus_memory.py::test_bonus_b1_before_after_threshold_prevents_profile_pollution PASSED [ 50%]
+lab/tests/student/test_bonus_memory.py::test_bonus_b2_deterministic_decay_and_reinforcement PASSED [ 75%]
+lab/tests/student/test_bonus_memory.py::test_bonus_b2_forgetting_risk_vs_pinned_core_identity PASSED [100%]
+
+============================== 4 passed in 0.21s ==============================
